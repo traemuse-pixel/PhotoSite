@@ -1,0 +1,59 @@
+h1{
+    font-family: 'Ubuntu';
+    border-bottom: solid lightgray ;
+    width: 500px;
+    margin-left:500px;
+    text-align:center;
+}
+#img1{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+    margin-left: 275px;
+    margin-bottom: 50px;
+}
+#img2{
+    float:left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+#img3{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+    margin-bottom: 50px;
+}
+#img4{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-bottom: 50px;
+}
+#img5{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+    margin-left: 275px;
+}
+#img6{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+}
+#img7{
+    float: left;
+    width: 200px;
+    height: 200px;
+    margin-right: 50px;
+}
+#img8{
+    float: left;
+    width: 200px;
+    height: 200px;
+}
